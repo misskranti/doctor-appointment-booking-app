@@ -49,7 +49,7 @@ npm install
 ## Create PostgreSQL database
 createdb doctor_appointment_db
 
-# Or using psql
+## Or using psql
 psql -U postgres
 CREATE DATABASE doctor_appointment_db;
 \q
@@ -57,15 +57,15 @@ CREATE DATABASE doctor_appointment_db;
 
 ### 4. Environment Configuration
 
-# Copy environment file
+## Copy environment file
 cp .env.example .env 
 
-# Update .env with your database credentials
+## Update .env with your database credentials
 
 
 ### 5. Run Database Migrations
 
-# The app will auto-sync tables in development mode
+## The app will auto-sync tables in development mode
 npm run start:dev
 
 
@@ -171,13 +171,13 @@ curl -X POST http://localhost:3000/api/appointments \\
 ## 🧪 Testing
 
 
-# Unit tests
+## Unit tests
 npm run test
 
-# E2E tests
+## E2E tests
 npm run test:e2e
 
-# Test coverage
+## Test coverage
 npm run test:cov
 
 
@@ -213,10 +213,10 @@ The seed script creates:
 
 ### Using Docker (Optional)
 
-# Build image
+## Build image
 docker build -t doctor-appointment-api .
 
-# Run with docker-compose
+## Run with docker-compose
 docker-compose up -d
 
 
