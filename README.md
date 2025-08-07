@@ -34,9 +34,9 @@ A comprehensive NestJS backend system for managing doctor appointments with Post
  
 ### 1. Clone the repository
 
-git clone https://github.com/misskranti/Doctor-Appointment-App.git 
+git clone https://github.com/misskranti/doctor-appointment-booking-app.git
 
-cd Doctor-Appointment-App
+cd doctor-appointment-booking-app
 
 
 ### 2. Install dependencies
