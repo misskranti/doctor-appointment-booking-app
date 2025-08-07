@@ -46,7 +46,7 @@ npm install
 
 ### 3. Database Setup
 
-# Create PostgreSQL database
+## Create PostgreSQL database
 createdb doctor_appointment_db
 
 # Or using psql
