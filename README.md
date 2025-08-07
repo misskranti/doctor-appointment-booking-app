@@ -58,7 +58,7 @@ CREATE DATABASE doctor_appointment_db;
 ### 4. Environment Configuration
 
 # Copy environment file
-cp .env.example .env
+cp .env.example .env 
 
 # Update .env with your database credentials
 
