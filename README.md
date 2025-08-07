@@ -33,18 +33,19 @@ A comprehensive NestJS backend system for managing doctor appointments with Post
 ## 🔧 Installation & Setup
 
 ### 1. Clone the repository
-bash
+
 git clone https://github.com/misskranti/Doctor-Appointment-Booking.git
+
 cd Doctor-Appointment-Booking
 
 
 ### 2. Install dependencies
-bash
+
 npm install
 
 
 ### 3. Database Setup
-bash
+
 # Create PostgreSQL database
 createdb doctor_appointment_db
 
@@ -55,7 +56,7 @@ CREATE DATABASE doctor_appointment_db;
 
 
 ### 4. Environment Configuration
-bash
+
 # Copy environment file
 cp .env.example .env
 
@@ -63,25 +64,25 @@ cp .env.example .env
 
 
 ### 5. Run Database Migrations
-bash
+
 # The app will auto-sync tables in development mode
 npm run start:dev
 
 
 ### 6. Seed Database (Optional)
-bash
+
 npm run seed
 
 
 ## 🚀 Running the Application
 
 ### Development
-bash
+
 npm run start:dev
 
 
 ### Production
-bash
+
 npm run build
 npm run start:prod
 
@@ -111,7 +112,7 @@ The application will be available at:
 ## 🔍 API Usage Examples
 
 ### 1. Register a User
-bash
+
 curl -X POST http://localhost:3000/api/auth/register \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -124,17 +125,17 @@ curl -X POST http://localhost:3000/api/auth/register \\
 
 
 ### 2. Get All Doctors
-bash
+
 curl -X GET "http://localhost:3000/api/doctors?specialization=Cardiology&page=1&limit=10"
 
 
 ### 3. Check Available Slots
-bash
+
 curl -X GET "http://localhost:3000/api/doctors/{doctor-id}/available-slots?date=2024-01-15"
 
 
 ### 4. Book an Appointment
-bash
+
 curl -X POST http://localhost:3000/api/appointments \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -169,7 +170,7 @@ curl -X POST http://localhost:3000/api/appointments \\
 
 ## 🧪 Testing
 
-bash
+
 # Unit tests
 npm run test
 
@@ -211,7 +212,7 @@ The seed script creates:
 ## 🚀 Deployment
 
 ### Using Docker (Optional)
-bash
+
 # Build image
 docker build -t doctor-appointment-api .
 
